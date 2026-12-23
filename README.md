@@ -136,6 +136,8 @@
 
 仅包含前端部分的 low code 平台
 
+* [Base Screen](https://github.com/translateServers/base-screen)
+  * 可嵌入、跨框架的可视化应用设计器与运行时基座（Viewer / Designer / 物料 / 蓝图，MIT）
 * [MAKA](http://maka.im/)
 * [易企秀](https://store.eqxiu.com/)
 * [上线了](https://www.sxl.cn/)
