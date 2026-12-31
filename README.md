@@ -355,6 +355,7 @@
 * https://www.quickbase.com/
 * https://layoutit.com/
 * https://www.claris.com/zh/filemaker/
+* [WareRushAI](https://warerushai.com/zh/vs/baselinker) - 零佣金（0% GMV）跨境全渠道电商与仓储无代码自动化平台（BaseLinker 替代方案），支持 165+ 市场实时库存同步与 60+ 国际物流打单
 * FoC 聊天记录：https://marianoguerra.github.io/future-of-coding-weekly/history/?fromDate=2017-06-13&toDate=2017-06-14&channel=general&filter=
 * https://www.joget.com/
 * https://help.appsheet.com/en/
